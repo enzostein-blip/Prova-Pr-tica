@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arquivo Animus | Assassin's Creed</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container">
+      <h1>Arquivo Animus</h1>
+      <p class="subtitulo">Base de Dados Histórica da Irmandade dos Assassinos</p>
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a href="#sobre">O Credo</a></li>
+          <li><a href="#assassinos">Assassinos</a></li>
+          <li><a href="#animus">Simulador Animus</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="sobre" class="cartao">
+      <h2>O Universo e o Animus</h2>
+      <div class="grade-sobre">
+        <div>
+          <p>
+            <strong>Assassin's Creed</strong> acompanha o conflito milenar entre a Irmandade dos Assassinos,
+            que luta pelo livre-arbítrio da humanidade, e a Ordem dos Templários, que busca a paz por meio do controle.
+          </p>
+          <p>
+            Por meio do <strong>Animus</strong>, uma máquina capaz de ler memórias genéticas armazenadas no DNA,
+            é possível reviver momentos decisivos de ancestrais em diferentes épocas da história.
+          </p>
+          <blockquote>
+            "Nada é verdade, tudo é permitido." — Máxima do Credo
+          </blockquote>
+        </div>
+        <figure class="imagem-destaque">
+          <img src="img/animus-banner.jpg" alt="Interface futurista do sistema Animus com linhas de DNA iluminadas">
+          <figcaption>Simulação de memória genética no Animus.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="assassinos" class="cartao">
+      <h2>Mestres da Irmandade</h2>
+      <p>Conheça alguns dos principais protagonistas registrados nos arquivos do Animus:</p>
+
+      <ul class="lista-assassinos">
+        <li class="item-assassino">
+          <img src="img/altair.jpg" alt="Altaïr Ibn-La'Ahad com capuz branco clássico da Terceira Cruzada">
+          <h3>Altaïr Ibn-La'Ahad</h3>
+          <p><strong>Época:</strong> Terceira Cruzada (1191)</p>
+          <p><strong>Local:</strong> Terra Santa (Masyaf, Jerusalém)</p>
+        </li>
+
+        <li class="item-assassino">
+          <img src="img/ezio.jpg" alt="Ezio Auditore da Firenze em traje renascentista italiano">
+          <h3>Ezio Auditore da Firenze</h3>
+          <p><strong>Época:</strong> Renascimento (1476–1512)</p>
+          <p><strong>Local:</strong> Itália e Constantinopla</p>
+        </li>
+
+        <li class="item-assassino">
+          <img src="img/connor.jpg" alt="Connor Kenway com capuz e machado tomahawk na Revolução Americana">
+          <h3>Connor (Ratonhnhaké:ton)</h3>
+          <p><strong>Época:</strong> Revolução Americana (1775)</p>
+          <p><strong>Local:</strong> Colônias Americanas</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="animus" class="cartao">
+      <h2>Calculadora de Sincronização do Animus</h2>
+      <p>Preencha os dados da sua sessão para calcular o percentual de sincronia genética.</p>
+
+      <form id="form-animus" novalidate>
+        <div class="campo">
+          <label for="nome-agente">Nome do Iniciado:</label>
+          <input type="text" id="nome-agente" name="nome-agente" placeholder="Ex.: Desmond Miles">
+        </div>
+
+        <div class="campo">
+          <label for="epoca">Período Histórico:</label>
+          <select id="epoca" name="epoca">
+            <option value="">-- Selecione um arquivo --</option>
+            <option value="cruzadas">Terceira Cruzada (Altaïr)</option>
+            <option value="renascimento">Renascimento Italiano (Ezio)</option>
+            <option value="revolucao">Revolução Americana (Connor)</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="memorias-concluidas">Memórias Sincronizadas (de 1 a 12):</label>
+          <input type="number" id="memorias-concluidas" name="memorias-concluidas" min="1" max="12" placeholder="Ex.: 9">
+        </div>
+
+        <div class="campo">
+          <label for="horas-jogadas">Tempo de Simulação (horas):</label>
+          <input type="number" id="horas-jogadas" name="horas-jogadas" step="0.5" placeholder="Ex.: 14.5">
+        </div>
+
+        <button type="submit" class="btn-sincronizar">Calcular Sincronização</button>
+      </form>
+
+
+      <div id="mensagem-resultado" class="caixa-resultado" aria-live="polite"></div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto Escolar — Curso Técnico em Desenvolvimento de Sistemas (SENAI SC)</p>
+      <p>Tema: Assassin's Creed (Direitos de imagem pertencentes à Ubisoft / Fontes detalhadas no README.md)</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
